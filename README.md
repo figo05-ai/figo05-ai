@@ -1,16 +1,23 @@
-## Hi there 👋
+ 👋 Hi there, I'm Felopater Nabil!
 
-<!--
-**figo05-ai/figo05-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ 🚀 Backend & Full Stack Software Developer
+Passionate about building robust, secure, and scalable web applications. I specialize in backend development with a strong focus on clean code, architecture, and system administration.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🛠️ Tech Stack & Tools
+*   **Languages & Frameworks:** PHP, Laravel, JavaScript (Node.js, Express)
+*   **Databases:** MySQL, Microsoft SQL Server, MongoDB
+*   **DevOps & Environment:** Linux (Ubuntu/Xubuntu), Docker, Git
+*   **Core Fundamentals:** OOP, SOLID Principles, Design Patterns, Data Structures
+
+---
+
+ 🌱 Currently Working On
+*   **Z-Chain:** Leading the development of a software supply chain security system utilizing AI, eBPF, and Post-Quantum Cryptography (Targeting May 2027).
+*   **Enterprise Solutions:** Developing complete systems like *Skillup* (Attendance Management) and tailored solutions like *Tanqia*.
+
+---
+
+ 📫 How to reach me:
+*   **LinkedIn:** [Felopater Nabil](https://www.linkedin.com/in/felopter-nabil)
