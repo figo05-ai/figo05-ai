@@ -59,5 +59,5 @@ I work across the stack when the product requires it, using TypeScript and JavaS
 ## Contact
 
 - **Portfolio:** [philozz.com](https://www.philozz.com)
-- **LinkedIn:** [Felopater Nabil](https://www.linkedin.com/in/felopter-nabil)
+- **LinkedIn:** [Philopater Nabil](https://www.linkedin.com/in/felopter-nabil)
 - **GitHub:** [@figo05-ai](https://github.com/figo05-ai)
