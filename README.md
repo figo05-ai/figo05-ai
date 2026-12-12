@@ -1,6 +1,6 @@
 <div align="center">
 
-# Felopater Nabil
+# Philopater Nabil
 
 **Backend-Focused Full-Stack Developer**
 
