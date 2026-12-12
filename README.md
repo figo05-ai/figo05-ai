@@ -46,46 +46,6 @@ I work across the stack when the product requires it, using TypeScript and JavaS
 
 ---
 
-## Selected Projects
-
-### Backend & APIs
-
-**[Grocery-Elite-Squad](https://github.com/figo05-ai/Grocery-Elite-Squad)**<br>
-`Laravel 12` · `PHP 8.3+` · `MySQL` · `Sanctum` · `Stripe`<br>
-Grocery delivery REST API with catalogue, cart and checkout flows, Stripe payments, address management, and AI-assisted product support.<br>
-[Repository](https://github.com/figo05-ai/Grocery-Elite-Squad)
-
-**[NTI-Grade](https://github.com/figo05-ai/NTI-Grade)**<br>
-`Laravel 11` · `PHP 8.3` · `MySQL` · `Sanctum` · `Swagger`<br>
-Café commerce backend with authentication, product and order workflows, and an admin management dashboard.<br>
-[Repository](https://github.com/figo05-ai/NTI-Grade)
-
-**[Academy](https://github.com/figo05-ai/Academy)**<br>
-`Laravel 13` · `PHP 8.5` · `MySQL` · `Alpine.js` · `Tailwind CSS`<br>
-Learning management system for course and session delivery, with student progress tracking.<br>
-[Repository](https://github.com/figo05-ai/Academy) · [Live platform](https://the-technical-office-for-landscaping-works.com)
-
-### Product & Frontend
-
-**[Skill-Up Showcase](https://github.com/figo05-ai/Skill-Up-Showcase)**<br>
-`React 19` · `TypeScript` · `Vite` · `Tailwind CSS 4`<br>
-Independent frontend-only HRMS demonstration with Arabic RTL, synthetic data, analytics, and certificate workflows.<br>
-[Repository](https://github.com/figo05-ai/Skill-Up-Showcase) · [Live demo](https://skill-up-showcase.vercel.app)
-
-**[Mobile Store POS](https://github.com/figo05-ai/Mobile-Store-Showcase)**<br>
-`Laravel 12` · `Filament` · `Livewire` · `MySQL`<br>
-Product showcase for a proprietary retail POS covering sales, inventory, repairs, accounting, and multi-branch operations.<br>
-[Product showcase](https://github.com/figo05-ai/Mobile-Store-Showcase)
-
-**[PHILO Portfolio](https://github.com/figo05-ai/Philozz)**<br>
-`Next.js` · `TypeScript` · `React Three Fiber`<br>
-Scroll-driven 3D engineering portfolio and technical writing platform.<br>
-[Repository](https://github.com/figo05-ai/Philozz) · [Live portfolio](https://www.philozz.com)
-
-> Skill-Up Showcase is an independent frontend demonstration with synthetic data. Mobile Store POS is a public product showcase; its proprietary source code is not included.
-
----
-
 ## Engineering Interests
 
 - **Backend architecture** — domain boundaries, service design, transactions, and failure-aware workflows.
