@@ -12,7 +12,7 @@ I build Laravel systems, REST APIs, and maintainable full-stack products — wit
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
 </p>
 
-[Portfolio](https://www.philozz.com) · [LinkedIn](https://www.linkedin.com/in/felopter-nabil) · [GitHub](https://github.com/figo05-ai)
+[Portfolio](https://www.philozz.com) · [LinkedIn](https://www.linkedin.com/in/philopter-nabil/) · [GitHub](https://github.com/figo05-ai)
 
 </div>
 
